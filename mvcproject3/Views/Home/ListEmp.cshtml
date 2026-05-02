@@ -1,0 +1,32 @@
+﻿
+
+ @{ ViewBag.Title = "ListEmp";
+
+     }
+
+<h2>ListEmp</h2>
+<table class="table">
+    <thead>
+        <tr>
+            <th>EmployeeId</th>
+            <th>Employeename</th>
+            <th>Employeedept</th>
+            <th>EmployeeEmail</th>
+            <th>EmployeeSalary</th>
+            <th>EmployeeJoinDate</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var emp in Model)
+        {
+           <tr>
+            <td>@emp.EmpId</td>
+            <td>@emp.Name</td>
+            <td>@emp.department</td>
+            <td>@emp.Email</td>
+            <td>@emp.salary</td>
+            <td>@emp.Joindate.ToShortDateString()</td>
+        </tr>
+        }
+    </tbody>
+</table>

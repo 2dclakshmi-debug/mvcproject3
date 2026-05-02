@@ -65,5 +65,51 @@ namespace mvcproject3.Controllers
 
             return View(std);
         }
+        public ActionResult Employeedetails()
+        {
+            Employee emp = new Employee()
+            {
+                EmpId = 1,
+                Name = "Ramu",
+                department = "Hr",
+                Email = "ramu123@gmail.com",
+                salary = 50000,
+                Joindate = new DateTime(2026,2,12)
+            };
+                
+            return View(emp);
+        }
+        public ActionResult ListEmp()
+        {
+            List<Employee> emp1 = new List<Employee>()
+            {
+            new Employee() {
+                EmpId=1,
+                Name="Raju",
+                department="Hr",
+                Email="raju123@gmail.com",
+                salary=10000000,
+                Joindate=new DateTime(2026,1,11)
+                },
+            new Employee() {
+                EmpId=2,
+                Name="Rahul",
+                department="Development",
+                Email="rahul123@gmail.com",
+                salary=10000000,
+                Joindate=new DateTime(2026,1,11)
+                },
+            new Employee() {
+                EmpId=3,
+                Name="Ramesh",
+                department="Development",
+                Email="rameshl123@gmail.com",
+                salary=10000000,
+                Joindate=new DateTime(2026,1,11)
+                },
+
+            };
+            return View(emp1);
+        }
     }
 }

@@ -16,7 +16,7 @@ namespace mvcproject3
             routes.MapRoute(
                 name: "Default",
                 url: "{controller}/{action}/{id}",
-                defaults: new { controller = "Home", action = "liststd", id = UrlParameter.Optional }
+                defaults: new { controller = "Home", action = "ListEmp", id = UrlParameter.Optional }
             );
         }
     }
